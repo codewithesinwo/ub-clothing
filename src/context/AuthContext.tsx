@@ -21,37 +21,37 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
 
   useEffect(() => {
-    const stored = localStorage.getItem("drayvn_user");
+    const stored = localStorage.getItem("ub-clothing_user");
     if (stored) setUser(JSON.parse(stored));
   }, []);
 
   const signup = async (name: string, email: string, password: string) => {
-    const users = JSON.parse(localStorage.getItem("drayvn_users") || "[]");
+    const users = JSON.parse(localStorage.getItem("ub-clothing_users") || "[]");
     const exists = users.find((u: { email: string }) => u.email === email);
     if (exists) return { success: false, message: "Email already registered." };
 
     const newUser = { name, email, password };
     users.push(newUser);
-    localStorage.setItem("drayvn_users", JSON.stringify(users));
-    localStorage.setItem("drayvn_user", JSON.stringify({ name, email }));
+    localStorage.setItem("ub-clothing_users", JSON.stringify(users));
+    localStorage.setItem("ub-clothing_user", JSON.stringify({ name, email }));
     setUser({ name, email });
     return { success: true, message: "Account created successfully." };
   };
 
   const login = async (email: string, password: string) => {
-    const users = JSON.parse(localStorage.getItem("drayvn_users") || "[]");
+    const users = JSON.parse(localStorage.getItem("ub-clothing_users") || "[]");
     const found = users.find(
       (u: { email: string; password: string }) =>
         u.email === email && u.password === password
     );
     if (!found) return { success: false, message: "Invalid email or password." };
-    localStorage.setItem("drayvn_user", JSON.stringify({ name: found.name, email: found.email }));
+    localStorage.setItem("ub-clothing_user", JSON.stringify({ name: found.name, email: found.email }));
     setUser({ name: found.name, email: found.email });
     return { success: true, message: "Welcome back!" };
   };
 
   const logout = () => {
-    localStorage.removeItem("drayvn_user");
+    localStorage.removeItem("ub-clothing_user");
     setUser(null);
   };
 

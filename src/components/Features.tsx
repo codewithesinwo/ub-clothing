@@ -27,7 +27,7 @@ const features = [
     icon: RiShieldCheckLine,
     title: "Lifetime Warranty",
     description:
-      "Built to last a lifetime. Every DRAYVN piece comes with our unconditional lifetime warranty — no questions asked.",
+      "Built to last a lifetime. Every UB-CLOTHING piece comes with our unconditional lifetime warranty — no questions asked.",
   },
   {
     icon: RiWindyLine,
@@ -84,14 +84,14 @@ export default function Features() {
           className="text-center max-w-2xl mx-auto mb-16"
         >
           <span className="text-[#B11226] text-xs font-semibold tracking-widest uppercase">
-            Why DRAYVN
+            Why UB-CLOTHING
           </span>
           <h2 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
             Built Different
           </h2>
           <p className="mt-4 text-[#A1A1AA] text-base leading-relaxed">
             Every detail is considered. Every material is chosen with purpose.
-            This is what separates DRAYVN from everything else.
+            This is what separates UB-CLOTHING from everything else.
           </p>
         </motion.div>
 

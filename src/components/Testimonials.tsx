@@ -6,7 +6,7 @@ import { RiDoubleQuotesL } from "@remixicon/react";
 const testimonials = [
   {
     quote:
-      "DRAYVN has completely changed how I think about clothing. The quality is unmatched and the fit is absolutely perfect. Worth every penny.",
+      "UB-CLOTHING has completely changed how I think about clothing. The quality is unmatched and the fit is absolutely perfect. Worth every penny.",
     name: "Marcus Chen",
     role: "Creative Director, Tokyo",
   },
@@ -18,7 +18,7 @@ const testimonials = [
   },
   {
     quote:
-      "Every piece I own from DRAYVN still looks brand new after two years. The lifetime warranty is real and the brand stands behind it.",
+      "Every piece I own from UB-CLOTHING still looks brand new after two years. The lifetime warranty is real and the brand stands behind it.",
     name: "Lukas Müller",
     role: "Architect, Berlin",
   },

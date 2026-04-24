@@ -7,7 +7,7 @@ import { RiCloseLine } from "@remixicon/react";
 const messages = [
   "Free shipping on all orders over $150 — Worldwide",
   "New Collection 2026 is now live — Shop Now",
-  "Lifetime Warranty on every DRAYVN piece",
+  "Lifetime Warranty on every UB-CLOTHING piece",
   "Sustainable. Minimal. Engineered for the Future.",
 ];
 

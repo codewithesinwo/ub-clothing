@@ -80,8 +80,8 @@ export default function AuthModal({ open, onClose, defaultTab = "login" }: AuthM
                   </h2>
                   <p className="text-[#A1A1AA] text-sm mt-0.5">
                     {tab === "login"
-                      ? "Sign in to your DRAYVN account"
-                      : "Join the DRAYVN community"}
+                      ? "Sign in to your UB-CLOTHING account"
+                      : "Join the UB-CLOTHING community"}
                   </p>
                 </div>
                 <button

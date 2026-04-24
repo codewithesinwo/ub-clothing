@@ -33,7 +33,7 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-2 flex flex-col gap-6">
             <a href="#" className="text-white font-extrabold text-2xl tracking-widest uppercase">
-              DRAYVN
+              UB-CLOTHING
             </a>
             <p className="text-[#A1A1AA] text-sm leading-relaxed max-w-xs">
               Premium techwear engineered for the future. Built for those who
@@ -84,7 +84,7 @@ export default function Footer() {
         {/* Divider */}
         <div className="border-t border-white/5 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-[#A1A1AA] text-xs">
-            © 2026 DRAYVN. All rights reserved.
+            © 2026 UB-CLOTHING. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <a href="#" className="text-[#A1A1AA] hover:text-white text-xs transition-colors duration-300">
